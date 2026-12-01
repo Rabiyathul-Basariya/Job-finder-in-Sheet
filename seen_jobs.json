@@ -118,5 +118,11 @@
     "company": "Stripe",
     "role": "Staff Product Manager, GenAI and Agent Foundations",
     "tailored_resume": "/home/runner/work/Job-finder-in-Sheet/Job-finder-in-Sheet/tailored_resumes/Tailored_Resume_Stripe_Staff_Product_Manager__GenAI_and_Agent_Foundations.txt"
+  },
+  "Stripe_Staff Product Manager, Infrastructure": {
+    "discovered_at": "2026-12-01",
+    "company": "Stripe",
+    "role": "Staff Product Manager, Infrastructure",
+    "tailored_resume": "/home/runner/work/Job-finder-in-Sheet/Job-finder-in-Sheet/tailored_resumes/Tailored_Resume_Stripe_Staff_Product_Manager__Infrastructure.txt"
   }
 }
